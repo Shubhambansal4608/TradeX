@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeX</title>
+    <link rel="stylesheet" href="TradeX.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">
+                <div class="brand-icon" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>Trade<span style="color: #10b981;">Wise</span></span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" aria-label="Toggle Navigation">
+            <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#overview">Overview</a>
+                <a href="#markets">Market Types</a>
+                <a href="#strategies">Key Strategies</a>
+                <a href="#risk">Risk Management</a>
+                <a href="#glossary">Glossary</a>
+                <a href="#learn" class="nav-cta">Start Learning</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="live-dot"></span>
+                        <span>Educational Finance &amp; Market Analysis Project</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Decode the Mechanics of <span class="highlight">Modern Trading</span>
+                    </h1>
+                    <p class="hero-description">
+                        A structured guide to understanding global financial markets, price action, core trading strategies, and disciplined risk management principles.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#overview" class="btn btn-primary">Explore Market Basics &rarr;</a>
+                        <a href="#strategies" class="btn btn-secondary">View Trading Styles</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong class="mono">$7.5T+</strong>
+                            <span>Daily Global FX Volume</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong class="mono">4 Core</strong>
+                            <span>Asset Classes Covered</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong class="mono">1–2%</strong>
+                            <span>Golden Risk Rule</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card" >
+                    <div class="chart-header">
+                        <div class="ticker-info">
+                            <h3>NDX / USD <span class="ticker-badge mono">INDEX</span></h3>
+                            <span style="font-size: 0.78rem; color:#64748b;;">1H Price Action Simulation</span>
+                        </div>
+                        <div class="ticker-price mono">
+                            <span class="price">21,480.50</span>
+                            <span class="change">+2.45% ▲</span>
+                        </div>
+                    </div>
+
+                    <div class="candlestick-canvas">
+                        <div class="candle bear c1" title="Bearish Candle"><div class="candle-body"></div></div>
+                        <div class="candle bull c2" title="Bullish Candle"><div class="candle-body"></div></div>
+                        <div class="candle bull c3" title="Bullish Candle"><div class="candle-body"></div></div>
+                        <div class="candle bear c4" title="Bearish Pullback"><div class="candle-body"></div></div>
+                        <div class="candle bull c5" title="Bullish Reversal"><div class="candle-body"></div></div>
+                        <div class="candle bull c6" title="Strong Breakout"><div class="candle-body"></div></div>
+                        <div class="candle bull c7" title="Continuation"><div class="candle-body"></div></div>
+                        <div class="candle bear c8" title="Consolidation"><div class="candle-body"></div></div>
+                        <div class="candle bull c9" title="Momentum Surge"><div class="candle-body"></div></div>
+                        <div class="candle bull c10" title="Trend High"><div class="candle-body"></div></div>
+                    </div>
+
+                    <div class="chart-footer mono">
+                        <span>OPEN: 20,966.10</span>
+                        <span>HIGH: 21,512.00</span>
+                        <span>VOL: 1.84M</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Market Overview-->
+        <section id="overview" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01 / Market Overview</span>
+                    <h2 class="section-title">What is Financial Trading?</h2>
+                    <p class="section-subtitle">
+                        Trading is the active buying and selling of financial instruments—such as stocks, currencies, commodities, or digital assets—with the objective of generating returns from short- to medium-term price fluctuations.
+                    </p>
+                </div>
+
+                <div class="overview-grid">
+                    <div class="concept-box">
+                        <h3>&#9878; Supply, Demand &amp; Price Discovery</h3>
+                        <p>
+                            Every financial market operates as a continuous auction. When buyers outnumber sellers, demand pushes asset prices upward (a <strong>bullish</strong> move). When sellers dominate, supply drives prices lower (a <strong>bearish</strong> move).
+                        </p>
+                        <p>
+                            Traders analyze charts, economic reports, and market sentiment to anticipate these shifts before they fully unfold.
+                        </p>
+                        <div class="pill-list">
+                            <span class="pill">Bid &amp; Ask Quotes</span>
+                            <span class="pill">Order Books</span>
+                            <span class="pill">Market Liquidity</span>
+                            <span class="pill">Price Action</span>
+                        </div>
+                    </div>
+
+                    <div class="concept-box">
+                        <h3>&#128200; How Traders Analyze Markets</h3>
+                        <p>
+                            <strong>Technical Analysis:</strong> Studying historical price charts, candlestick patterns, support/resistance levels, and mathematical indicators (like RSI and Moving Averages) to time entries and exits.
+                        </p>
+                        <p>
+                            <strong>Fundamental Analysis:</strong> Evaluating intrinsic value through corporate earnings, interest rates, inflation data, and geopolitical developments.
+                        </p>
+                        <div class="pill-list">
+                            <span class="pill">Candlestick Patterns</span>
+                            <span class="pill">Support &amp; Resistance</span>
+                            <span class="pill">Macroeconomics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin-bottom: 1rem; font-size: 1.25rem;">Short-Term Trading vs. Long-Term Investing</h3>
+                <div class="table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Key Dimension</th>
+                                <th class="col-trade">Active Trading</th>
+                                <th class="col-invest">Long-Term Investing</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Time Horizon</strong></td>
+                                <td>Seconds, minutes, days, or a few weeks</td>
+                                <td>Years or even decades</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Primary Objective</strong></td>
+                                <td>Capitalize on short-term price volatility and momentum</td>
+                                <td>Build wealth gradually via compounding and business growth</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Core Analysis Method</strong></td>
+                                <td>Technical analysis, chart patterns, and order flow</td>
+                                <td>Fundamental analysis, financial statements, and dividends</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Trade Frequency</strong></td>
+                                <td>High (multiple trades per day, week, or month)</td>
+                                <td>Low (periodic portfolio rebalancing)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Risk Management Tool</strong></td>
+                                <td>Strict Stop-Loss orders and position sizing per trade</td>
+                                <td>Asset allocation and broad sector diversification</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!--    financial markets -->
+        <section id="markets" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02 / Asset Classes</span>
+                    <h2 class="section-title">Types of Financial Markets</h2>
+                    <p class="section-subtitle">
+                        Modern electronic trading connects participants to diverse global asset classes, each with unique trading hours, volatility profiles, and catalysts.
+                    </p>
+                </div>
+
+                <div class="markets-grid">
+                    <!-- Card 1: Stock Market -->
+                    <article class="market-card">
+                        <div>
+                            <div class="market-icon" style="color: #3b82f6;">&#127970;</div>
+                            <h3>Stock Market (Equities)</h3>
+                            <p>
+                                Shares represent fractional ownership in publicly listed companies (e.g., Apple, Reliance, Microsoft) traded on centralized exchanges like the NYSE, NASDAQ, or NSE.
+                            </p>
+                        </div>
+                        <div class="market-meta mono">
+                            <span>Hours: <strong>Exchange</strong></span>
+                            <span>Catalyst: <strong>Earnings</strong></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Forex -->
+                    <article class="market-card">
+                        <div>
+                            <div class="market-icon" style="color: #10b981;">&#127760;</div>
+                            <h3>Forex (Foreign Exchange)</h3>
+                            <p>
+                                The world's largest and most liquid decentralized market, where national currencies are traded in pairs (such as EUR/USD or USD/JPY) based on interest rates and macro policy.
+                            </p>
+                        </div>
+                        <div class="market-meta mono">
+                            <span>Hours: <strong>24/5</strong></span>
+                            <span>Liquidity: <strong>Highest</strong></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Cryptocurrencies -->
+                    <article class="market-card">
+                        <div>
+                            <div class="market-icon" style="color: #f59e0b;">&#8383;</div>
+                            <h3>Cryptocurrencies</h3>
+                            <p>
+                                Decentralized digital assets secured by blockchain technology, including Bitcoin (BTC) and Ethereum (ETH). Known for high volatility and continuous non-stop market access.
+                            </p>
+                        </div>
+                        <div class="market-meta mono">
+                            <span>Hours: <strong>24/7/365</strong></span>
+                            <span>Volatility: <strong>High</strong></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Commodities & Indices -->
+                    <article class="market-card">
+                        <div>
+                            <div class="market-icon" style="color: #ef4444;">&#9874;</div>
+                            <h3>Commodities &amp; Indices</h3>
+                            <p>
+                                Trade raw physical goods like Gold, Crude Oil, and Wheat, or speculate on broad market benchmarks like the S&amp;P 500 and Nifty 50 that track baskets of top stocks.
+                            </p>
+                        </div>
+                        <div class="market-meta mono">
+                            <span>Focus: <strong>Macro/Global</strong></span>
+                            <span>Type: <strong>CFDs/Futures</strong></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- /*trading strategies*/ -->
+        <section id="strategies" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03 / Methodologies</span>
+                    <h2 class="section-title">Popular Trading Strategies</h2>
+                    <p class="section-subtitle">
+                        Traders select a style based on their available screen time, psychological temperament, and capital size.
+                    </p>
+                </div>
+
+                <div class="strategies-grid">
+                    <!-- Strategy 1: Scalping -->
+                    <article class="strategy-card">
+                        <div class="strategy-top">
+                            <h3>1. Scalping</h3>
+                            <span class="timeframe-badge mono">Seconds – Minutes</span>
+                        </div>
+                        <p>
+                            The fastest-paced trading style. Scalpers execute dozens of trades in a single session to capture tiny price movements (a few ticks or pips), relying on ultra-low spreads and rapid execution.
+                        </p>
+                        <div class="strategy-specs">
+                            <div>
+                                <span>Chart Timeframes</span>
+                                <strong class="mono">1m / 5m Charts</strong>
+                            </div>
+                            <div>
+                                <span>Screen Commitment</span>
+                                <strong>Very High (Intense)</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Strategy 2: Day Trading -->
+                    <article class="strategy-card">
+                        <div class="strategy-top">
+                            <h3>2. Day Trading</h3>
+                            <span class="timeframe-badge mono">Intraday (Same Day)</span>
+                        </div>
+                        <p>
+                            All positions are opened and closed within the same market session. By exiting before the closing bell, day traders completely eliminate overnight gap risk caused by after-hours news.
+                        </p>
+                        <div class="strategy-specs">
+                            <div>
+                                <span>Chart Timeframes</span>
+                                <strong class="mono">5m / 15m / 1H</strong>
+                            </div>
+                            <div>
+                                <span>Overnight Exposure</span>
+                                <strong>None (Flat at Close)</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Strategy 3: Swing Trading -->
+                    <article class="strategy-card">
+                        <div class="strategy-top">
+                            <h3>3. Swing Trading</h3>
+                            <span class="timeframe-badge mono">Days – Weeks</span>
+                        </div>
+                        <p>
+                            Swing traders aim to capture a single "swing" or momentum wave in a trend. It balances technical chart patterns with key catalysts and is ideal for students or professionals with limited daily screen time.
+                        </p>
+                        <div class="strategy-specs">
+                            <div>
+                                <span>Chart Timeframes</span>
+                                <strong class="mono">4H / Daily Charts</strong>
+                            </div>
+                            <div>
+                                <span>Screen Commitment</span>
+                                <strong>Moderate (1–2 hrs/day)</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Strategy 4: Position Trading -->
+                    <article class="strategy-card">
+                        <div class="strategy-top">
+                            <h3>4. Position Trading</h3>
+                            <span class="timeframe-badge mono">Weeks – Months</span>
+                        </div>
+                        <p>
+                            The longest-term trading approach. Position traders ignore minor daily market noise to ride major macroeconomic trends, combining weekly chart analysis with fundamental economic shifts.
+                        </p>
+                        <div class="strategy-specs">
+                            <div>
+                                <span>Chart Timeframes</span>
+                                <strong class="mono">Daily / Weekly</strong>
+                            </div>
+                            <div>
+                                <span>Screen Commitment</span>
+                                <strong>Low (Weekly Review)</strong>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- /*Golden Rules of risk management*/ -->
+        <section id="risk" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04 / Capital Preservation</span>
+                    <h2 class="section-title">Golden Rules of Risk Management</h2>
+                    <p class="section-subtitle">
+                        Professional traders focus first on protecting their downside. Without strict risk rules, a single losing streak can wipe out months of gains.
+                    </p>
+                </div>
+
+                <div class="risk-grid">
+                    <!-- Rule 1 -->
+                    <div class="risk-card critical">
+                        <span class="risk-number mono">RULE 01 // HARD EXIT</span>
+                        <h3>Always Use a Stop-Loss</h3>
+                        <p>
+                            A Stop-Loss is an automated order that closes your trade at a predetermined price level if the market moves against you, capping your maximum loss before emotions interfere.
+                        </p>
+                    </div>
+
+                    <!-- Rule 2 -->
+                    <div class="risk-card">
+                        <span class="risk-number mono">RULE 02 // THE 1–2% RULE</span>
+                        <h3>Strict Position Sizing</h3>
+                        <p>
+                            Never risk more than 1% to 2% of your total account balance on a single trade. Even ten consecutive losses will still leave over 80% of your capital intact to recover.
+                        </p>
+                    </div>
+
+                    <!-- Rule 3 -->
+                    <div class="risk-card">
+                        <span class="risk-number mono">RULE 03 // ASYMMETRY</span>
+                        <h3>Risk-to-Reward Ratio (1:2+)</h3>
+                        <p>
+                            Only take setups where potential profit is at least twice the potential loss (1:2 or 1:3 R:R). With a 1:3 ratio, you can be profitable even if you win only 35% of your trades.
+                        </p>
+                    </div>
+
+                    <!-- Rule 4 -->
+                    <div class="risk-card warning">
+                        <span class="risk-number mono">RULE 04 // PSYCHOLOGY</span>
+                        <h3>Emotional Discipline</h3>
+                        <p>
+                            Avoid "revenge trading" after a loss or chasing prices out of FOMO (Fear Of Missing Out). Follow a written trading plan and maintain a journal of every trade.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- /*Essential trading glossary*/ -->
+        <section id="glossary" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05 / Terminology</span>
+                    <h2 class="section-title">Essential Trading Glossary</h2>
+                    <p class="section-subtitle">
+                        Core market vocabulary every beginner needs to read charts, execute orders, and understand financial news.
+                    </p>
+                </div>
+
+                <!-- 2-Column Glossary Grid -->
+                <div class="glossary-grid">
+                    <div class="glossary-item">
+                        <div class="glossary-term">
+                            <span>Bull vs. Bear Market</span>
+                            <span class="term-tag">Sentiment</span>
+                        </div>
+                        <p>
+                            A <strong>Bull Market</strong> features rising prices and investor optimism (symbolized by a bull thrusting its horns upward). A <strong>Bear Market</strong> reflects falling prices (typically down 20%+) and pessimism.
+                        </p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <div class="glossary-term">
+                            <span>Liquidity</span>
+                            <span class="term-tag">Execution</span>
+                        </div>
+                        <p>
+                            How quickly and easily an asset can be bought or sold without causing a significant change in its price. High-liquidity markets feature tight spreads and fast order fills.
+                        </p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <div class="glossary-term">
+                            <span>Volatility</span>
+                            <span class="term-tag">Price Action</span>
+                        </div>
+                        <p>
+                            The degree and speed of price fluctuations over a given period. High volatility creates larger profit opportunities—but also carries greater risk of rapid losses.
+                        </p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <div class="glossary-term">
+                            <span>Bid-Ask Spread</span>
+                            <span class="term-tag">Cost</span>
+                        </div>
+                        <p>
+                            The difference between the highest price a buyer is willing to pay (<strong>Bid</strong>) and the lowest price a seller is willing to accept (<strong>Ask</strong>). This represents an implicit transaction cost.
+                        </p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <div class="glossary-term">
+                            <span>Leverage &amp; Margin</span>
+                            <span class="term-tag">Capital</span>
+                        </div>
+                        <p>
+                            <strong>Leverage</strong> allows traders to control a larger market position using a smaller deposit called <strong>Margin</strong>. While leverage magnifies potential profits, it equally magnifies losses.
+                        </p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <div class="glossary-term">
+                            <span>Long vs. Short Position</span>
+                            <span class="term-tag">Direction</span>
+                        </div>
+                        <p>
+                            Going <strong>Long</strong> means buying an asset expecting its price to rise. Going <strong>Short</strong> means selling borrowed shares/contracts first, aiming to buy them back later at a lower price.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Pure HTML5 Accordion FAQ -->
+                <div class="faq-container">
+                    <h3 class="faq-title">Frequently Asked Beginner Questions</h3>
+
+                    <details class="faq-item" open>
+                        <summary>How should a beginner practice trading without risking real money?</summary>
+                        <div class="faq-answer">
+                            Beginners should start with a <strong>Demo Account (Paper Trading)</strong>. Demo platforms simulate live market prices using virtual funds, allowing you to practice placing orders, testing strategies, and managing stop-losses risk-free.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What is a candlestick chart and why do traders prefer it?</summary>
+                        <div class="faq-answer">
+                            Invented in 18th-century Japan, each candlestick displays four key data points for a chosen timeframe: the <strong>Open, High, Low, and Close (OHLC)</strong> prices. Green (bullish) candles show the price closed higher than it opened, while red (bearish) candles show it closed lower.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Why do most beginner traders lose money initially?</summary>
+                        <div class="faq-answer">
+                            Studies show the main causes are over-leveraging, trading without a stop-loss, risking too much on a single idea, and letting fear or greed override a structured plan.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--Star Learning-->
+        <section id="learn" class="cta-section">
+            <div class="container">
+                <div class="cta-banner">
+                    <span class="section-tag">Beginner Roadmap</span>
+                    <h2>Ready to Build Your Market Foundation?</h2>
+                    <p>
+                        Follow this four-step progression before ever committing live capital to the financial markets.
+                    </p>
+                    <div class="checklist-row mono">
+                        <span>1. Learn Chart Basics</span>
+                        <span>2. Backtest 1 Strategy</span>
+                        <span>3. Paper Trade 60 Days</span>
+                        <span>4. Risk Max 1% Live</span>
+                    </div>
+                    <a href="#overview" class="btn btn-primary">Review Project Guide &uarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- /*footer*/ -->
+     <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="brand">
+                        <div class="brand-icon" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span>Trade<span style="color: #10b981;">Wise</span></span>
+                    </a>
+                    <p>
+                        An educational web design and financial literacy project built with semantic HTML5 and modern CSS3. Designed to demystify market mechanics for students and aspiring analysts.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Curriculum Sections</h4>
+                    <ul class="footer-links">
+                        <li><a href="#overview">Market Overview</a></li>
+                        <li><a href="#markets">Asset Classes</a></li>
+                        <li><a href="#strategies">Trading Strategies</a></li>
+                        <li><a href="#risk">Risk Management</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Reference &amp; Study</h4>
+                    <ul class="footer-links">
+                        <li><a href="#glossary">Essential Glossary</a></li>
+                        <li><a href="#learn">Beginner Roadmap</a></li>
+                        <li><a href="#">Back to Top &uarr;</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="disclaimer">
+                <span><strong>Educational Disclaimer:</strong> Content is for academic and informational purposes only and does not constitute financial or investment advice.</span>
+                <span>&copy; 2026 TradeWise Student Project. Built with Pure HTML &amp; CSS.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
